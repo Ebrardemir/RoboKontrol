@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="124dp"
+        android:height="124dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="45"
+                android:endColor="#00A3A3"
+                android:startColor="#0A84FF" />
+        </shape>
+    </item>
+
+    <item
+        android:width="56dp"
+        android:height="56dp"
+        android:gravity="center"
+        android:drawable="@android:drawable/ic_menu_compass"
+        android:tint="#FFFFFFFF" />
+</layer-list>
